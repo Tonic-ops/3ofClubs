@@ -1,0 +1,11 @@
+# Python's compiled cache files. Python rebuilds these automatically,
+# so they don't belong in the repo.
+__pycache__/
+*.pyc
+
+# Saved receipts from testing
+receipts/
+
+# Editor settings
+.vscode/
+.idea/
